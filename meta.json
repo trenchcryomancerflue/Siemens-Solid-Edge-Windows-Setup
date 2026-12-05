@@ -1,0 +1,21 @@
+{
+  "repo": "siemens-solid-edge-windows-setup",
+  "product": "Siemens Solid Edge",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "siemens-solid-edge",
+    "siemens-solid-edge-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Siemens Solid Edge Windows Setup"
+}
